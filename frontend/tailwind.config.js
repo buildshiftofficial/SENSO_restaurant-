@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.jsx'],theme:{extend:{colors:{ink:'#0D0C0A',coal:'#171511',gold:'#C6A15B',ivory:'#F2EBDD',stone:'#AAA397',line:'#39342A'},fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['Manrope','system-ui','sans-serif']}}}}

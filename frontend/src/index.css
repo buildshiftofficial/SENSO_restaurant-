@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{body{@apply bg-ink text-stone font-sans leading-7}h1,h2,h3{@apply font-serif text-ivory leading-tight}h1{@apply text-5xl md:text-7xl}h2{@apply text-4xl md:text-5xl}h3{@apply text-2xl}:focus-visible{outline:2px solid #C6A15B;outline-offset:3px}}
+@layer components{.wrap{@apply mx-auto max-w-6xl px-6}.sec{@apply wrap py-20 md:py-28}.btn{@apply inline-block border border-gold px-6 py-3 text-sm text-ivory transition hover:bg-gold hover:text-ink disabled:opacity-50}.solid{@apply bg-gold text-ink hover:bg-ivory}.field{@apply mt-1 w-full border border-line bg-ink p-3 text-ivory [color-scheme:dark]}}
+.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 30%}@keyframes rise{from{opacity:.2;translate:0 24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

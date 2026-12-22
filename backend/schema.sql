@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS reservations (
+  id SERIAL PRIMARY KEY, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL,
+  date DATE NOT NULL, time TEXT NOT NULL, guests INT NOT NULL CHECK (guests BETWEEN 1 AND 16),
+  requests TEXT, created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
